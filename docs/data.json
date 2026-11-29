@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-29T02:25:19.383Z",
+ "generatedAt": "2026-11-29T10:47:49.291Z",
  "chainId": 4663,
  "router": "0x2f2804fad735a38015650f32f95ad5e08d6b3ee5",
  "feeContract": "0x76c30317bb8c0bc47e2ac5d83b329fe9f386f4e7",
  "fromBlock": 114000000,
- "indexedToBlock": 125446612,
+ "indexedToBlock": 125689131,
  "explorer": "https://robinhoodchain.blockscout.com",
  "excludedTraders": [],
  "tokens": {
@@ -50,6 +50,10 @@
   },
   "0xc72b96e0e48ecd4dc75e1e45396e26300bc39681": {
    "symbol": "INTC",
+   "decimals": 18
+  },
+  "0x30768b5482e5dd8a2487ce0be61e01fa03af37ff": {
+   "symbol": "BULL",
    "decimals": 18
   }
  },
@@ -1256,6 +1260,34 @@
     }
    ],
    "usd": 3.554816831378483,
+   "usdBasis": "ETH"
+  },
+  {
+   "id": "0x88c6a97e123a0a4f5b6ac22a4b628e61c30cf2a165221221a3c607068b271c92:17",
+   "hash": "0x88c6a97e123a0a4f5b6ac22a4b628e61c30cf2a165221221a3c607068b271c92",
+   "block": 125635423,
+   "time": 1795943341,
+   "trader": "0xcdd29acaa75b13055c186c0f687bb38d59b30886",
+   "recipient": "0xcdd29acaa75b13055c186c0f687bb38d59b30886",
+   "tokenIn": "0x30768b5482e5dd8a2487ce0be61e01fa03af37ff",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 25000.204411789287,
+   "amountOut": 0.003630989120064432,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 7.26343092631e-7,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [
+    {
+     "address": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+     "label": "Uniswap v4"
+    }
+   ],
+   "usd": 6.104708426315788,
    "usdBasis": "ETH"
   }
  ]
