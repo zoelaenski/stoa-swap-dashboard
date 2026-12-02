@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-01T13:53:40.290Z",
+ "generatedAt": "2026-12-02T12:13:20.326Z",
  "chainId": 4663,
  "router": "0x2f2804fad735a38015650f32f95ad5e08d6b3ee5",
  "feeContract": "0x76c30317bb8c0bc47e2ac5d83b329fe9f386f4e7",
  "fromBlock": 114000000,
- "indexedToBlock": 127386788,
+ "indexedToBlock": 128145744,
  "explorer": "https://robinhoodchain.blockscout.com",
  "excludedTraders": [],
  "tokens": {
@@ -74,6 +74,10 @@
   },
   "0x5dd89189769deb28e1e24fb8623e28856b6b5300": {
    "symbol": "TIDE",
+   "decimals": 18
+  },
+  "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344": {
+   "symbol": "USO",
    "decimals": 18
   }
  },
@@ -1773,6 +1777,62 @@
    ],
    "usd": 0.084742,
    "usdBasis": "USDG"
+  },
+  {
+   "id": "0x141a8f24e417cd7d9d5b9ae56ad26faad53ba6f4b999137b5eec4ad93bb6f37d:14",
+   "hash": "0x141a8f24e417cd7d9d5b9ae56ad26faad53ba6f4b999137b5eec4ad93bb6f37d",
+   "block": 127943803,
+   "time": 1796191579,
+   "trader": "0x03ee9b693071ae84c9ab88af4023ad703de20bd1",
+   "recipient": "0x03ee9b693071ae84c9ab88af4023ad703de20bd1",
+   "tokenIn": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 0.17646722,
+   "amountOut": 0.01501762655319573,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000003004126135866,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [
+    {
+     "address": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+     "label": "Uniswap v4"
+    }
+   ],
+   "usd": 25.457418452160383,
+   "usdBasis": "ETH"
+  },
+  {
+   "id": "0xb8073c37931c4c9de4e8301087542983df1e861d863e722eae8a80f3ccbf1545:22",
+   "hash": "0xb8073c37931c4c9de4e8301087542983df1e861d863e722eae8a80f3ccbf1545",
+   "block": 127944228,
+   "time": 1796191630,
+   "trader": "0x03ee9b693071ae84c9ab88af4023ad703de20bd1",
+   "recipient": "0x03ee9b693071ae84c9ab88af4023ad703de20bd1",
+   "tokenIn": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 0.15205212,
+   "amountOut": 0.012293962141869858,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000002459284285231,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [
+    {
+     "address": "0xc3c9f0171490ef0f4536fe493f3b0ebb5ee0cb5e",
+     "label": "V3-style pool 0xc3c9…cb5e"
+    }
+   ],
+   "usd": 20.840346347139576,
+   "usdBasis": "ETH"
   }
  ]
 }
