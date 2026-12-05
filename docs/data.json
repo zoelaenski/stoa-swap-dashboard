@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-05T17:42:17.217Z",
+ "generatedAt": "2026-12-05T23:45:01.478Z",
  "chainId": 4663,
  "router": "0x2f2804fad735a38015650f32f95ad5e08d6b3ee5",
  "feeContract": "0x76c30317bb8c0bc47e2ac5d83b329fe9f386f4e7",
  "fromBlock": 114000000,
- "indexedToBlock": 130833988,
+ "indexedToBlock": 131035742,
  "explorer": "https://robinhoodchain.blockscout.com",
  "excludedTraders": [],
  "tokens": {
@@ -4693,6 +4693,444 @@
    ],
    "venues": [],
    "usd": 10.108137,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x251f731b0a658e7a41fc12a08248351967cab6b293c560d598be3447370c985b:9",
+   "hash": "0x251f731b0a658e7a41fc12a08248351967cab6b293c560d598be3447370c985b",
+   "block": 130842412,
+   "time": 1796493396,
+   "trader": "0x83ad394ecd405fe372579b0e5d0d78143469e69c",
+   "recipient": "0x83ad394ecd405fe372579b0e5d0d78143469e69c",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 9.882843,
+   "amountOut": 0.007237987924593579,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000001447887162351,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 9.882843,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0xadb2a314848136402042cba988d83960f71939c705a49c1e411cf184b0e50751:19",
+   "hash": "0xadb2a314848136402042cba988d83960f71939c705a49c1e411cf184b0e50751",
+   "block": 130845538,
+   "time": 1796493720,
+   "trader": "0x78e12517dc2d2d09dbc89f370c2f408eab6327b6",
+   "recipient": "0xe4862b7605f0cd66796f5d1a9cc936462642b515",
+   "tokenIn": "0x14c0a77e792f6c9818888630e95c50cf3b48c979",
+   "tokenOut": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "amountIn": 272096.3445989935,
+   "amountOut": 9.182442,
+   "fees": [
+    {
+     "token": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.001836,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [
+    {
+     "address": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+     "label": "Uniswap v4"
+    },
+    {
+     "address": "0x52e65b17fb6e5ba00ed806f37afcd2daa50271ca",
+     "label": "V3-style pool 0x52e6…71ca"
+    }
+   ],
+   "usd": 9.182442,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x72a382385359fe859b31d8fccd296ff033398fd4a0f2f3e39ae16dcc06eb78fa:9",
+   "hash": "0x72a382385359fe859b31d8fccd296ff033398fd4a0f2f3e39ae16dcc06eb78fa",
+   "block": 130858072,
+   "time": 1796495017,
+   "trader": "0x59291c752fd00e2ac18d351c49e74c7d851ca94f",
+   "recipient": "0x59291c752fd00e2ac18d351c49e74c7d851ca94f",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 9.584201,
+   "amountOut": 0.007132819761065276,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000001426849322077,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 9.584201,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x51b7000b41d71597f4a5ad37a4592a4704769215ab6d2bad321955662ce27c77:14",
+   "hash": "0x51b7000b41d71597f4a5ad37a4592a4704769215ab6d2bad321955662ce27c77",
+   "block": 130871724,
+   "time": 1796496452,
+   "trader": "0x8e638c0d59c386d711f439d482f69d75ca0cd117",
+   "recipient": "0x8e638c0d59c386d711f439d482f69d75ca0cd117",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 9.463773,
+   "amountOut": 0.007127712112603529,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000001425827588038,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 9.463773,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0xdf46feb7402966d851c95c68e47ccc1e69c8f110863df716ad2ea0f913e0ea74:62",
+   "hash": "0xdf46feb7402966d851c95c68e47ccc1e69c8f110863df716ad2ea0f913e0ea74",
+   "block": 130885479,
+   "time": 1796497911,
+   "trader": "0xdbcdb4c7a8929fc5a6a01bfcb538f988888228e2",
+   "recipient": "0xdbcdb4c7a8929fc5a6a01bfcb538f988888228e2",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 1.103576,
+   "amountOut": 0.000830860318604908,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 1.66205304781e-7,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 1.103576,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x1284d320781a0ab6905aa7384813a45015761d48bb3b9d8e68cd401bd72b216c:13",
+   "hash": "0x1284d320781a0ab6905aa7384813a45015761d48bb3b9d8e68cd401bd72b216c",
+   "block": 130900835,
+   "time": 1796499561,
+   "trader": "0x8a40f5292f47cbb2767ebeea1341b8cbf527729c",
+   "recipient": "0x8a40f5292f47cbb2767ebeea1341b8cbf527729c",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 9.334228,
+   "amountOut": 0.007075259166194655,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000001415334900218,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 9.334228,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0xd42a6146f73c494a8b63b061df2c8bcc1bda0b4a1e8e59c41a10447408eae5fe:9",
+   "hash": "0xd42a6146f73c494a8b63b061df2c8bcc1bda0b4a1e8e59c41a10447408eae5fe",
+   "block": 130912270,
+   "time": 1796500795,
+   "trader": "0xfd2968c68a9043931709cee7543168eb1cbbf215",
+   "recipient": "0xfd2968c68a9043931709cee7543168eb1cbbf215",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 9.280607,
+   "amountOut": 0.007059289222365618,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000001412140272527,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 9.280607,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x4b456501aaafaaf1f79e8d73b2813a6727496c65e3c6b12b77778c1b328457fb:9",
+   "hash": "0x4b456501aaafaaf1f79e8d73b2813a6727496c65e3c6b12b77778c1b328457fb",
+   "block": 130931458,
+   "time": 1796502842,
+   "trader": "0x934c1180e36a8bb3316b136af891faf680fd8bb8",
+   "recipient": "0x934c1180e36a8bb3316b136af891faf680fd8bb8",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 9.191367,
+   "amountOut": 0.006958715805631453,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000001392021565439,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 9.191367,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0xc140bafb06f91cd3717500cbb8f7d7de7b38b43ec0797c35c2d5ad8fe41f6aad:79",
+   "hash": "0xc140bafb06f91cd3717500cbb8f7d7de7b38b43ec0797c35c2d5ad8fe41f6aad",
+   "block": 130934009,
+   "time": 1796503129,
+   "trader": "0x145ddee0c5a581a960f818a59d9a45d5d6067a5f",
+   "recipient": "0x145ddee0c5a581a960f818a59d9a45d5d6067a5f",
+   "tokenIn": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+   "tokenOut": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "amountIn": 101.62570332294491,
+   "amountOut": 8.297082,
+   "fees": [
+    {
+     "token": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.001659,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [
+    {
+     "address": "0xf2a0be59ab76b96f957bd5e5b967f2b75e8db269",
+     "label": "V3-style pool 0xf2a0…b269"
+    }
+   ],
+   "usd": 8.297082,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0xfbd9b904385e5663bb2bdda430a045d556ef633ec96cc2d1bdd16896e23fc716:11",
+   "hash": "0xfbd9b904385e5663bb2bdda430a045d556ef633ec96cc2d1bdd16896e23fc716",
+   "block": 130942519,
+   "time": 1796504076,
+   "trader": "0x94925cb5c1d154b73533dc51e5c04e7060074cb6",
+   "recipient": "0x94925cb5c1d154b73533dc51e5c04e7060074cb6",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 9.122286,
+   "amountOut": 0.006905385532338165,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000001381353377143,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 9.122286,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x3b06648681f0d28fcb7c9c190be4e127fa7b8b7018ea4468d6e28e8c83f66379:19",
+   "hash": "0x3b06648681f0d28fcb7c9c190be4e127fa7b8b7018ea4468d6e28e8c83f66379",
+   "block": 130945050,
+   "time": 1796504365,
+   "trader": "0x2aa32b6881cfa247b22ed130838d13797360a16d",
+   "recipient": "0x2aa32b6881cfa247b22ed130838d13797360a16d",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x80e10255a83b257f5a8674d363f547842aa53b8e",
+   "amountIn": 14.930577,
+   "amountOut": 0.425617962170749,
+   "fees": [
+    {
+     "token": "0x80e10255a83b257f5a8674d363f547842aa53b8e",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000085140620558261,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [
+    {
+     "address": "0x59848647aff854d7ea97a9ff955653da178e8677",
+     "label": "V3-style pool 0x5984…8677"
+    }
+   ],
+   "usd": 14.930577,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x40237fe9e7272d8b936462e397514b60f0a53b0430da52c8907b8a4dead43ce9:28",
+   "hash": "0x40237fe9e7272d8b936462e397514b60f0a53b0430da52c8907b8a4dead43ce9",
+   "block": 130956140,
+   "time": 1796505530,
+   "trader": "0x83ad394ecd405fe372579b0e5d0d78143469e69c",
+   "recipient": "0x83ad394ecd405fe372579b0e5d0d78143469e69c",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x80e10255a83b257f5a8674d363f547842aa53b8e",
+   "amountIn": 10,
+   "amountOut": 0.2850703553449499,
+   "fees": [
+    {
+     "token": "0x80e10255a83b257f5a8674d363f547842aa53b8e",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000057025476164222,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [
+    {
+     "address": "0x59848647aff854d7ea97a9ff955653da178e8677",
+     "label": "V3-style pool 0x5984…8677"
+    }
+   ],
+   "usd": 10,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x1060a217cea4ee3b0fb72d0cc7786de66e586b7ef92dbee2709edda30f21eb7c:9",
+   "hash": "0x1060a217cea4ee3b0fb72d0cc7786de66e586b7ef92dbee2709edda30f21eb7c",
+   "block": 130964271,
+   "time": 1796506385,
+   "trader": "0x0aa88147016e298bd6fafbfbc9314df3319b0d63",
+   "recipient": "0x0aa88147016e298bd6fafbfbc9314df3319b0d63",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 9.102423,
+   "amountOut": 0.0067751689305873,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000001355304847086,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 9.102423,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x61dd69d095eeeea3838ab42dff4c2d2da1e5ce68e10c777af58c3e4cba69ce37:18",
+   "hash": "0x61dd69d095eeeea3838ab42dff4c2d2da1e5ce68e10c777af58c3e4cba69ce37",
+   "block": 130973287,
+   "time": 1796507352,
+   "trader": "0x170567eda3b7c8f1d60c5072497cffe0d19f05a6",
+   "recipient": "0x170567eda3b7c8f1d60c5072497cffe0d19f05a6",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 9.072671,
+   "amountOut": 0.006768314449703231,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000001353933676675,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 9.072671,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x708b02da367666398996a2f5179ab2a1fd48c92ea761fc1a260f65d80a369048:21",
+   "hash": "0x708b02da367666398996a2f5179ab2a1fd48c92ea761fc1a260f65d80a369048",
+   "block": 130988745,
+   "time": 1796509011,
+   "trader": "0xd2524d37bc274fe5a9c30f4a71f85712db16aade",
+   "recipient": "0xd2524d37bc274fe5a9c30f4a71f85712db16aade",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 8.973684,
+   "amountOut": 0.006665882545311232,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000001333443197701,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 8.973684,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x1d738efad3f9727331c609f4e26c901a13d7a1c64ccac290382a927940f1ae33:9",
+   "hash": "0x1d738efad3f9727331c609f4e26c901a13d7a1c64ccac290382a927940f1ae33",
+   "block": 130999836,
+   "time": 1796510237,
+   "trader": "0xfd24842bce4237b126190c6cd81d03a0cc8055d0",
+   "recipient": "0xfd24842bce4237b126190c6cd81d03a0cc8055d0",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 8.964224,
+   "amountOut": 0.006695010146306079,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000001339269883237,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 8.964224,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x19063c02588f2b4b3d644e49862d1b0dcf00805236bd2d42869b19a4d2a4cc16:9",
+   "hash": "0x19063c02588f2b4b3d644e49862d1b0dcf00805236bd2d42869b19a4d2a4cc16",
+   "block": 131010478,
+   "time": 1796511453,
+   "trader": "0x2762430a9674702cefdddbbeb7d2b5993f94c218",
+   "recipient": "0x2762430a9674702cefdddbbeb7d2b5993f94c218",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 8.683379,
+   "amountOut": 0.006521995895887108,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000001304660111199,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 8.683379,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x71901b94ed03b259006190ac33d7efacd6bccbf84e33b56e8bac8adf09cbcafe:15",
+   "hash": "0x71901b94ed03b259006190ac33d7efacd6bccbf84e33b56e8bac8adf09cbcafe",
+   "block": 131025250,
+   "time": 1796513094,
+   "trader": "0x8da4584ade0087d723b43e94ddaddf1a2c5f1021",
+   "recipient": "0x8da4584ade0087d723b43e94ddaddf1a2c5f1021",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 8.671657,
+   "amountOut": 0.00655587399781497,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.00000131143708698,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 8.671657,
    "usdBasis": "USDG"
   }
  ]
