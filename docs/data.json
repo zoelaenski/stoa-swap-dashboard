@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T15:13:34.391Z",
+ "generatedAt": "2026-12-09T01:22:47.403Z",
  "chainId": 4663,
  "router": "0x2f2804fad735a38015650f32f95ad5e08d6b3ee5",
  "feeContract": "0x76c30317bb8c0bc47e2ac5d83b329fe9f386f4e7",
  "fromBlock": 114000000,
- "indexedToBlock": 133162177,
+ "indexedToBlock": 133514485,
  "explorer": "https://robinhoodchain.blockscout.com",
  "excludedTraders": [],
  "tokens": {
@@ -8125,6 +8125,66 @@
     }
    ],
    "usd": 5,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x2f76aef381170faba1f39b653320ae02cb0043429fe815c43b9484c03992b47f:29",
+   "hash": "0x2f76aef381170faba1f39b653320ae02cb0043429fe815c43b9484c03992b47f",
+   "block": 133201305,
+   "time": 1796746750,
+   "trader": "0xa61a030a6964a429a01c0396bceac554ba49bf43",
+   "recipient": "0xa61a030a6964a429a01c0396bceac554ba49bf43",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
+   "amountIn": 2.5,
+   "amountOut": 53.88943831374829,
+   "fees": [
+    {
+     "token": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.010780043671483955,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [
+    {
+     "address": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+     "label": "Uniswap v4"
+    }
+   ],
+   "usd": 2.5,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x150c7ecc23b7d09cc6dca709e47a4c765497a2490abebbceb52941f1879b06a8:21",
+   "hash": "0x150c7ecc23b7d09cc6dca709e47a4c765497a2490abebbceb52941f1879b06a8",
+   "block": 133401071,
+   "time": 1796767425,
+   "trader": "0xc3f45c63e97429bda97daddcc38269a26476a055",
+   "recipient": "0xc3f45c63e97429bda97daddcc38269a26476a055",
+   "tokenIn": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+   "tokenOut": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "amountIn": 5.33808104295374,
+   "amountOut": 0.573519,
+   "fees": [
+    {
+     "token": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000114,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [
+    {
+     "address": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+     "label": "Uniswap v4"
+    },
+    {
+     "address": "0xfae65eaa11943f45e83d5b45dc7a7c801c51bfb0",
+     "label": "V3-style pool 0xfae6…bfb0"
+    }
+   ],
+   "usd": 0.573519,
    "usdBasis": "USDG"
   }
  ]
