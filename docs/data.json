@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17T20:19:03.202Z",
+ "generatedAt": "2026-12-17T23:45:05.701Z",
  "chainId": 4663,
  "router": "0x2f2804fad735a38015650f32f95ad5e08d6b3ee5",
  "feeContract": "0x76c30317bb8c0bc47e2ac5d83b329fe9f386f4e7",
  "fromBlock": 114000000,
- "indexedToBlock": 140581975,
+ "indexedToBlock": 140701549,
  "explorer": "https://robinhoodchain.blockscout.com",
  "excludedTraders": [],
  "tokens": {
@@ -11278,6 +11278,29 @@
    ],
    "venues": [],
    "usd": 6.856563,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x0aea35fc76de95c0bb7cf225c26e105ed3a0fc19b7b52d3b50e9fe848b0c14cc:10",
+   "hash": "0x0aea35fc76de95c0bb7cf225c26e105ed3a0fc19b7b52d3b50e9fe848b0c14cc",
+   "block": 140587337,
+   "time": 1797539303,
+   "trader": "0x2c0e719564fb5781a6c961c65c7e6ea226b99fc5",
+   "recipient": "0x2c0e719564fb5781a6c961c65c7e6ea226b99fc5",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 7.643692,
+   "amountOut": 0.005113078570067107,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.000001022820278069,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 7.643692,
    "usdBasis": "USDG"
   }
  ]
