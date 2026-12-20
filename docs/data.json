@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-20T01:38:48.040Z",
+ "generatedAt": "2026-12-20T07:30:38.320Z",
  "chainId": 4663,
  "router": "0x2f2804fad735a38015650f32f95ad5e08d6b3ee5",
  "feeContract": "0x76c30317bb8c0bc47e2ac5d83b329fe9f386f4e7",
  "fromBlock": 114000000,
- "indexedToBlock": 142296379,
+ "indexedToBlock": 142461100,
  "explorer": "https://robinhoodchain.blockscout.com",
  "excludedTraders": [],
  "tokens": {
