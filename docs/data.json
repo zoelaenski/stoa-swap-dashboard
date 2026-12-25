@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-25T07:19:49.437Z",
+ "generatedAt": "2026-12-25T14:59:03.444Z",
  "chainId": 4663,
  "router": "0x2f2804fad735a38015650f32f95ad5e08d6b3ee5",
  "feeContract": "0x76c30317bb8c0bc47e2ac5d83b329fe9f386f4e7",
  "fromBlock": 114000000,
- "indexedToBlock": 146220956,
+ "indexedToBlock": 146445708,
  "explorer": "https://robinhoodchain.blockscout.com",
  "excludedTraders": [],
  "tokens": {
@@ -11447,8 +11447,31 @@
      "label": "Uniswap v4"
     }
    ],
-   "usd": 2.4620212796412635,
+   "usd": 2.5413801532546083,
    "usdBasis": "ETH"
+  },
+  {
+   "id": "0xf3bd7019eed77e7a6afdb2be89eb4ede307b3ea24a5548ceb8bc5c3c5dc905b5:9",
+   "hash": "0xf3bd7019eed77e7a6afdb2be89eb4ede307b3ea24a5548ceb8bc5c3c5dc905b5",
+   "block": 146278405,
+   "time": 1798190328,
+   "trader": "0x7b45808e66a3b1136de8a5f3d4f75fda7243d881",
+   "recipient": "0x7b45808e66a3b1136de8a5f3d4f75fda7243d881",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 7.989384,
+   "amountOut": 0.005006144007867528,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 0.00000100142908739,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 7.989384,
+   "usdBasis": "USDG"
   }
  ]
 }
