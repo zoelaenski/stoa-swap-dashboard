@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-29T22:59:57.175Z",
+ "generatedAt": "2026-12-30T03:24:36.563Z",
  "chainId": 4663,
  "router": "0x2f2804fad735a38015650f32f95ad5e08d6b3ee5",
  "feeContract": "0x76c30317bb8c0bc47e2ac5d83b329fe9f386f4e7",
  "fromBlock": 114000000,
- "indexedToBlock": 149390196,
+ "indexedToBlock": 149515538,
  "explorer": "https://robinhoodchain.blockscout.com",
  "excludedTraders": [],
  "tokens": {
@@ -11780,6 +11780,52 @@
     }
    ],
    "usd": 21.493407,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x655df22d7a2778b0cf1f65940ac86084ca93166bc97774a5eeeba6095e1a4e0d:16",
+   "hash": "0x655df22d7a2778b0cf1f65940ac86084ca93166bc97774a5eeeba6095e1a4e0d",
+   "block": 149424525,
+   "time": 1798589474,
+   "trader": "0xaa249c59fb2cfe39e6f9fd5ac562cd90338def03",
+   "recipient": "0xaa249c59fb2cfe39e6f9fd5ac562cd90338def03",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 4.969362,
+   "amountOut": 0.003226360742935711,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 6.45401228832e-7,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 4.969362,
+   "usdBasis": "USDG"
+  },
+  {
+   "id": "0x51321455a3cb0f137ee8bcb57fd29d414639416b0d53a329375ce1a81f2c8639:9",
+   "hash": "0x51321455a3cb0f137ee8bcb57fd29d414639416b0d53a329375ce1a81f2c8639",
+   "block": 149425021,
+   "time": 1798589537,
+   "trader": "0xadaccd02ca373c57bf79438377ff78586497a6c1",
+   "recipient": "0xadaccd02ca373c57bf79438377ff78586497a6c1",
+   "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+   "tokenOut": "0x0000000000000000000000000000000000000000",
+   "amountIn": 4.476598,
+   "amountOut": 0.002904481951539793,
+   "fees": [
+    {
+     "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+     "referrer": "0x0000000000000000000000000000000000000000",
+     "amount": 5.81012592826e-7,
+     "toReferrer": 0
+    }
+   ],
+   "venues": [],
+   "usd": 4.476598,
    "usdBasis": "USDG"
   }
  ]
